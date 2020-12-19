@@ -1,0 +1,39 @@
+Tema: Q and A apliakcija
+
+Da li se aplikacija smije zvati "Ko pita ne skita", ako da li Vi predlazete drugi naziv?
+
+Da li se korisnik treba imati opciju registracije?
+
+Da li korisnki moze aplikaciju koristiti bez registracije kao "guest"?
+
+Prilikom registracije, ako se koristi username, da li treba nuditi alternativne opcije ako je zeljeno zauzeto (npr ne moze lampa, moze lampa123)?
+
+Kakve restrikcije treba imati za password (u smislu duzine, specijalnih alfanumerickih znakova, upper lower case)?
+
+Koji dodatni podaci su potrebi (e-mail, broj telefona itd)?
+
+U aplikaciji da li trebaju biti genericke teme za pitanja (npr. matematika, historija, geografija) ili treba biti dopusteno korisniku da sam definira neku specificnu temu pitanja (npr. primjena diferencijalnog racuna) ili je potrebno napraviti neki sistem kao sa # na drustvenim mrezama koji se moze koristi da se jedno pitanje oznaci kao da pripada vise tema (tipa primjena matematike u fizici)?
+
+Ako su dozvoljene korisnicki definirane teme da li je potrebno imati administratora teme sa posebnim pravima (brisanje pitanja, brisanje odgovora)?
+
+Da li treba imati limit na duzinu pitanja?
+
+Da li treba biti opcija da se od nekoliko ponudjenih odgovora oznaci ono koje zadovoljava korisnika(kako bi neko drugi znao sta je tacan odgovor)?
+
+Treba li moci oznaciti odgovor kao netacan, beskoristan, irelevantan za postavljeno pitanje?
+
+Da li treba omoguciti komentare ispod odgovora na pitanje?
+
+Da li treba imati opciju sortiranja prikaza pitanja po nekom kriteriju (broju odgovora ili neki drugi kriterij)?
+
+
+
+Treba li imati poseban prikaz profila korisnika koji mogu vidjeti drugi korisnici (prikaz njegovih podataka koje on zeli da javno pokazuje, njegova aktivnost, koliko ima postavljenih i odgovorenih pitanja)?
+
+
+Treba li imati opciju promjene teme aplikacije (light i dark theme ili neke druge koje definisete)?
+
+Kada se otvori aplikacija (nakon logina ako bude potreban) kako bi trebalo da se sadrzaj aplikacije prikaze u smislu da li treba samo biti meni sa nekim temama ili terba biti prikaz nekih "relevantnih"* pitanja?
+(ako je potreban prikaz pitanja sta bi se smatralo pod relevantnim, koji kriterij)
+
+
