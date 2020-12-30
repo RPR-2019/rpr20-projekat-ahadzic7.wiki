@@ -39,3 +39,28 @@ Tema: Q and A apliakcija
 * Da li aplikacija treba biti namijenjena za jedno specificno trziste, vezano po pitanju jezika interfacea ili trba biti internacionalna, da nudi opciju vise jezika, ako da kojki bi to jezici trebali biti ponudjeni?
 
 * Da li treba biti podrzan search i ako da po kojem kriteriju bi ga vrsili (kategorijama, naslovima pitanja, tekstu, odgovorima ili sve od navedenog)?
+
+
+
+
+Odgovori na pitanja:
+
+* Aplikacija može imati naziv po Vašem izboru. 
+* Korisnik treba imati opciju registracije.
+* Aplikacija se može koristiti i od strane "guest" korisnika, kojima je omogućen samo pregled pitanja i odgovora, ali ne i unos pitanja, niti odgovor na postavljena pitanja.
+* Poželjno je ponuditi alternativni username.
+* Password treba imati minimalno jedno veliko slovo, jedan broj i jedan specijalni znak. Dužina passworda treba biti minimalno 8 karaktera.
+* Osim username-a i password-a, potrebno je unijeti e-mail, ime i prezime prilikom registracije.
+* Aplikacija može imati oblasti koje ćete vi definisati, te će se u određenim oblastima postavljati odgovarajuća pitanja.
+* Nakon što korisnik kreira pitanje, potrebno mu je omogućiti opciju odabira VIŠE oblasti kojima pripada isto pitanje. 
+* Administrator treba da odobri pitanje koje je postavio bilo koji korisnik, kako bi se ono prikazalo. Također, administrator ima privilegije brisanja određenih pitanja.
+* Nije potrebno postavljati limit na pitanje ili odgovor, jer neka pitanja, a i odgovori, zahtijevaju šire obrazloženje.
+* Potrebno je omogućiti dodavanje slike i prilikom postavljanja pitanja, a i prilikom odgovora.
+* Potrebno je dodati opciju za pozitivno i negativno označavanje odgovora, kako bi drugi korisnici imali uvid u to koliko je odgovor korektan.
+* Potrebno je omogućiti više odgovora na postavljeno pitanje, ali i ostavljanje komentara na odgovore.
+* Potrebno je omogućiti filtriranje pitanja po oblastima, ali i sortiranje istih po broju odgovora na postavljeno pitanje ( prvo pitanje je ono "najpopularnije")
+* Potrebno je omogućiti prikaz profila korisnika, sa informacijama o njegovom imenu, prezimenu, te email-u za kontaktiranje. Osim toga po želji prikažite njegova postavljena pitanja i odgovore na neka druga.
+* Promjenu teme ostavljam Vama na izbor.
+* Prilikom pokretanja aplikacije, nakon logina, neka se prikaže slike koje predstavljaju oblasti (ne morate prikazati sve oblasti, nego broj oblasti po želji), a ispod toga 5 najnovijih pitanja iz svih oblasti. 
+* Aplikacija treba omogućiti engleski jezik i b/h/s, s tim da će se samo okruženje prilagođavati tom jeziku, a pitanja i odgovori ostaju onakvi kako su prvobitno napisani.
+* Search možete vršiti po oblastima ili ključnim riječima koje se nalaze u pitanju ili odgovoru. 
